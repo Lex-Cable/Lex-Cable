@@ -36,7 +36,23 @@ I'm a passionate full-stack developer with expertise in Python, JavaScript, Node
 
 ## ⚙️ My code works
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lex-Cable&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Lex-Cable&theme=tokyonight&hide_border=true&background=1A1B27&ring=6EA8FE&fire=6EA8FE&currStreakLabel=C084FC&sideLabels=6EA8FE&dates=2DD4BF"
+    alt="GitHub contribution totals, current streak, and longest streak for Lex-Cable"
+    width="100%"
+  />
+</p>
+
+<h3 align="center">Most Used Languages</h3>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lex-Cable&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=6EA8FE&text_color=2DD4BF"
+    alt="Most used programming languages for Lex-Cable"
+    width="65%"
+  />
+</p>
 
 ## 📫 How to reach me
 
