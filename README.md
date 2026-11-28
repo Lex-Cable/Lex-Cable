@@ -56,7 +56,7 @@ I'm a passionate full-stack developer with expertise in Python, JavaScript, Node
 
 ## 📫 How to reach me
 
-- 📧 Email: [lexc92603@gmail.com](mailto:jaccie.wambui26@gmail.com)
+- 📧 Email: [jaccie.wambui26@gmail.com](mailto:jaccie.wambui26@gmail.com)
 - 🦋 Bluesky: @Lex_Cab23
 - 🐘 Mastodon: [@Lex_Cab23](https://mastodon.social/@lex_Cab23)
 - ✍️ Dev.to: [@Lexcable](https://dev.to/lexcable)
